@@ -2,7 +2,7 @@
 
 ## Resumo
 
-O Tukanto não tem contas, publicidade nem estatísticas. Quem faz a app não recebe os teus dados. As listas ficam guardadas nesta TV, e a TV fala diretamente com o fornecedor da tua lista.
+O Tukanto não tem contas, publicidade nem estatísticas. A app não envia os teus dados a quem a faz. As listas ficam guardadas nesta TV, e a TV fala diretamente com o fornecedor da tua lista.
 
 Última alteração: 29 de dezembro de 2026.
 
@@ -32,6 +32,8 @@ GitHub: uma vez por dia, e quando abres as Definições, a app pergunta se há u
 
 Cloudflare: só quando pedes para medir a velocidade da internet. Recebe o teu IP.
 
+Ko-fi: só se apontares o telemóvel ao código de Paga-me um café. É o telemóvel que abre a página, e a app não envia nada. Se pagares, o Ko-fi e o serviço de pagamento tratam os teus dados com as regras deles, e quem faz a app pode receber o teu nome, o teu email e a mensagem que escreveres.
+
 Pesquisa por voz: só quando carregas no microfone. Quem ouve é o serviço de voz da TV, muitas vezes da Google, com as regras dele. A app recebe só o texto.
 
 Estes serviços podem estar noutros países, com outras regras de privacidade.
@@ -52,13 +54,13 @@ Os dados ficam na TV até os apagares. O guia guardado e as imagens vão sendo t
 
 Em Listas, Eliminar apaga a lista, os dados de acesso, os favoritos, os lembretes e o histórico dela. As pesquisas recentes apagam-se quando eliminas a última lista.
 
-Em Definições, Privacidade e licenças, Apagar tudo limpa a app inteira. Desinstalar faz o mesmo.
+Em Sobre, Privacidade e licenças, Apagar tudo limpa a app inteira. Desinstalar faz o mesmo.
 
 O que o fornecedor da lista guarda tem de ser pedido a ele.
 
 ## Os teus direitos
 
-A lei do teu país pode dar-te o direito de ver, corrigir, apagar ou levar os teus dados, e de te queixares à autoridade de proteção de dados. Em Portugal é a CNPD. Como quem faz a app não recebe os teus dados, podes ver, corrigir e apagar quase tudo diretamente na TV.
+A lei do teu país pode dar-te o direito de ver, corrigir, apagar ou levar os teus dados, e de te queixares à autoridade de proteção de dados. Em Portugal é a CNPD. Como a app não envia os teus dados a quem a faz, podes ver, corrigir e apagar quase tudo diretamente na TV.
 
 Se nos escreveres, usamos o teu email só para te responder.
 
