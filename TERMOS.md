@@ -14,6 +14,8 @@ Usa só listas e conteúdos a que tens direito, segundo a lei do teu país. És 
 
 A app é grátis. Não tem compras, subscrições nem publicidade, por isso não há nada a reembolsar. O que pagas ao teu fornecedor é entre ti e ele.
 
+Se quiseres, podes pagar um café a quem faz a app, na página do Ko-fi. É uma oferta: não é obrigatória, não desbloqueia nada e a app fica igual. O pagamento segue as regras do Ko-fi.
+
 ## Quem pode usar
 
 A app não é dirigida a menores. Deve ser um adulto a instalá-la e a decidir quem a usa em casa.
@@ -34,11 +36,11 @@ A app avisa quando há uma versão nova. És tu que escolhes se a instalas, e a 
 
 ## Peças de outros autores
 
-A app usa programas de outros autores, cada um com a sua licença. Estão na app, em Definições, Privacidade e licenças. Nada nestes termos limita os direitos que essas licenças te dão.
+A app usa programas de outros autores, cada um com a sua licença. Estão na app, em Sobre, Privacidade e licenças. Nada nestes termos limita os direitos que essas licenças te dão.
 
 ## Deixar de usar
 
-Podes parar quando quiseres: apaga tudo em Definições, Privacidade e licenças, ou desinstala a app.
+Podes parar quando quiseres: apaga tudo em Sobre, Privacidade e licenças, ou desinstala a app.
 
 ## Contacto
 
