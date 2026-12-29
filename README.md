@@ -1,8 +1,10 @@
 # Tukanto
 
-Leitor de listas IPTV para Android TV, em português: guia TV, filmes, favoritos, pausa e recuo nos canais em direto.
+Leitor de listas IPTV para Android TV, em português e inglês: guia TV, filmes, favoritos, pausa e recuo nos canais em direto.
 
 Até à versão 1.19 chamava-se Sofari.
+
+> **In English:** Tukanto is a free IPTV playlist player for Android TV. It comes with no channels: you add your own playlist. The app follows the language of your TV. To install, open the **Downloader** app and type **5835306**.
 
 **A app não traz canais.** Cada pessoa junta a lista do seu fornecedor (endereço, utilizador e palavra-passe). Os dados de acesso ficam guardados na TV, cifrados, e só são enviados ao fornecedor da lista. Muitos fornecedores usam ligações http, que não são cifradas.
 
