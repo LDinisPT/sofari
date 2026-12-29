@@ -4,7 +4,9 @@ Leitor de listas IPTV para Android TV, em português: guia TV, filmes, favoritos
 
 Até à versão 1.19 chamava-se Sofari.
 
-**A app não traz canais.** Cada pessoa junta a lista do seu fornecedor (endereço, utilizador e palavra-passe). Os dados ficam guardados só na TV.
+**A app não traz canais.** Cada pessoa junta a lista do seu fornecedor (endereço, utilizador e palavra-passe). Os dados de acesso ficam guardados na TV, cifrados, e só são enviados ao fornecedor da lista. Muitos fornecedores usam ligações http, que não são cifradas.
+
+Usa só listas a que tens direito. A app é grátis, não tem publicidade nem estatísticas, e não é dirigida a menores.
 
 ## Instalar
 
@@ -24,6 +26,10 @@ A app avisa quando há uma versão nova. Em **Definições**, escolhe **Atualiza
 
 Atualiza sempre por cima, **sem desinstalar**, para não perderes as listas e os favoritos.
 
-## Componentes de terceiros
+## Privacidade e termos
 
-Usa, entre outros, [AndroidX Media3](https://github.com/androidx/media) (Apache 2.0), [libVLC](https://www.videolan.org/vlc/libvlc.html) (LGPL 2.1), [OkHttp](https://square.github.io/okhttp/) (Apache 2.0) e as letras [Barlow](https://github.com/jpt/barlow) e [Outfit](https://github.com/Outfitio/Outfit-Fonts) (OFL).
+Lê a [política de privacidade](PRIVACIDADE.md) e os [termos de utilização](TERMOS.md). Na app estão em **Definições**, **Privacidade e licenças**, onde também podes apagar tudo.
+
+## Peças de outros autores
+
+A lista e as licenças completas estão na app, em **Definições**, **Privacidade e licenças**. Entre outras, usa [libVLC](https://www.videolan.org/vlc/libvlc.html) (LGPL 3, [compilado sem peças GPL](https://github.com/LDinisPT/libvlc-android-lgpl)), [AndroidX Media3](https://github.com/androidx/media), [OkHttp](https://square.github.io/okhttp/) (Apache 2.0) e as letras [Barlow](https://github.com/jpt/barlow) e [Outfit](https://github.com/Outfitio/Outfit-Fonts) (OFL).
