@@ -2,7 +2,7 @@
 
 Leitor de listas IPTV para Android TV, em português: guia TV, filmes, favoritos, pausa e recuo nos canais em direto.
 
-Até à versão 1.19 chamava-se Sofari, e o ficheiro ainda tem esse nome.
+Até à versão 1.19 chamava-se Sofari.
 
 **A app não traz canais.** Cada pessoa junta a lista do seu fornecedor (endereço, utilizador e palavra-passe). Os dados ficam guardados só na TV.
 
@@ -12,9 +12,9 @@ Precisa de uma TV ou box com **Android 8 ou mais recente**.
 
 1. Na TV, instala a app **Downloader** pela loja.
 2. Nas definições da TV, autoriza a Downloader a instalar apps desconhecidas.
-3. Na Downloader, escreve o número que te deram, ou este endereço:
+3. Na Downloader, escreve o número **5835306**, ou este endereço:
 
-   `https://github.com/LDinisPT/sofari/releases/latest/download/Sofari.apk`
+   `https://github.com/LDinisPT/sofari/releases/latest/download/Tukanto.apk`
 
 4. No fim da descarga, escolhe **Instalar**.
 
