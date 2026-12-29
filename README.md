@@ -28,8 +28,8 @@ Atualiza sempre por cima, **sem desinstalar**, para não perderes as listas e os
 
 ## Privacidade e termos
 
-Lê a [política de privacidade](PRIVACIDADE.md) e os [termos de utilização](TERMOS.md). Na app estão em **Definições**, **Privacidade e licenças**, onde também podes apagar tudo.
+Lê a [política de privacidade](PRIVACIDADE.md) e os [termos de utilização](TERMOS.md). Na app estão em **Sobre**, **Privacidade e licenças**, onde também podes apagar tudo.
 
 ## Peças de outros autores
 
-A lista e as licenças completas estão na app, em **Definições**, **Privacidade e licenças**. Entre outras, usa [libVLC](https://www.videolan.org/vlc/libvlc.html) (LGPL 3, [compilado sem peças GPL](https://github.com/LDinisPT/libvlc-android-lgpl)), [AndroidX Media3](https://github.com/androidx/media), [OkHttp](https://square.github.io/okhttp/) (Apache 2.0) e as letras [Barlow](https://github.com/jpt/barlow) e [Outfit](https://github.com/Outfitio/Outfit-Fonts) (OFL).
+A lista e as licenças completas estão na app, em **Sobre**, **Privacidade e licenças**. Entre outras, usa [libVLC](https://www.videolan.org/vlc/libvlc.html) (LGPL 3, [compilado sem peças GPL](https://github.com/LDinisPT/libvlc-android-lgpl)), [AndroidX Media3](https://github.com/androidx/media), [OkHttp](https://square.github.io/okhttp/) (Apache 2.0) e as letras [Barlow](https://github.com/jpt/barlow) e [Outfit](https://github.com/Outfitio/Outfit-Fonts) (OFL).
