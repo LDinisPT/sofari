@@ -4,7 +4,7 @@
 
 O Tukanto não tem contas, publicidade nem estatísticas. A app não envia os teus dados a quem a faz. As listas ficam guardadas nesta TV, e a TV fala diretamente com o fornecedor da tua lista.
 
-Última alteração: 29 de dezembro de 2026.
+Última alteração: 31 de dezembro de 2026.
 
 ## Quem é responsável
 
@@ -41,6 +41,10 @@ Estes serviços podem estar noutros países, com outras regras de privacidade.
 ## Enviar a lista pelo telemóvel ou pelo PC
 
 A página só está ligada enquanto o ecrã Adicionar lista está aberto, e pede o código que aparece na TV. Os dados vão pela rede de casa, sem cifra. Usa-a só numa rede em que confias.
+
+## Levar as listas para outra TV
+
+Em Listas, Guardar no telemóvel cria um ficheiro com as listas que escolheres: o endereço, o utilizador, a palavra-passe, os grupos escondidos e, se quiseres, os favoritos. O ficheiro vai cifrado e só abre com o código que aparece na TV. A app não o envia a ninguém: és tu que decides a quem o mandas, e por onde. Quem tiver o ficheiro e o código fica com acesso às listas. A TV não fica com cópia do ficheiro nem do código.
 
 ## Cookies
 
