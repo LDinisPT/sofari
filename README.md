@@ -1,14 +1,22 @@
 # Tukanto
 
-Leitor de listas IPTV para Android TV, em português e inglês: guia TV, filmes, favoritos, pausa e recuo nos canais em direto.
+Leitor de listas IPTV para Android TV, em português e inglês: guia TV, filmes, favoritos, pausa e recuo nos canais em direto, e dois canais ao mesmo tempo.
 
 Até à versão 1.19 chamava-se Sofari.
 
-> **In English:** Tukanto is a free IPTV playlist player for Android TV. It comes with no channels: you add your own playlist. The app follows the language of your TV. To install, open the **Downloader** app and type **5835306**.
+> **In English:** Tukanto is a free IPTV playlist player for Android TV. It comes with no channels: you add your own playlist. With Multiview you can watch two channels at the same time. The app follows the language of your TV. To install, open the **Downloader** app and type **5835306**.
 
 **A app não traz canais.** Cada pessoa junta a lista do seu fornecedor (endereço, utilizador e palavra-passe). Os dados de acesso ficam guardados na TV, cifrados, e só são enviados ao fornecedor da lista. Muitos fornecedores usam ligações http, que não são cifradas.
 
 Usa só listas a que tens direito. A app é grátis, não tem publicidade nem estatísticas, e não é dirigida a menores.
+
+## Dois canais ao mesmo tempo
+
+![Um jogo de futsal em ecrã inteiro, com outro canal pequeno no canto](https://ldinispt.github.io/tukanto/imagens/7-multiview-canto.webp)
+
+Com um canal aberto, carrega em **OK** e escolhe **Multiview**. Vês os dois lado a lado, ou um grande e outro no canto, e as setas do comando passam o som de um para o outro.
+
+A tua lista tem de permitir duas ligações, ou então juntas canais de duas listas. A imagem mostra canais inventados.
 
 ## Instalar
 
